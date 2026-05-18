@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Frontend Mentor | Contact form</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+  <div class="toast" id="toast">
+    <div class="toast-title">Message Sent!</div>
+    <p>Thanks for completing the form. We'll be in touch soon!</p>
+  </div>
+
+  <main class="container">
+    <h1>Contact Us</h1>
+
+    <form id="contactForm" novalidate>
+
+      <article class="row">
+        <article class="field">
+          <label class="required">First Name</label>
+          <input type="text" id="firstName">
+          <p class="error">This field is required</p>
+        </article>
+
+        <article class="field">
+          <label class="required">Last Name</label>
+          <input type="text" id="lastName">
+          <p class="error">This field is required</p>
+        </article>
+      </article>
+
+      <article class="field">
+        <label class="required">Email Address</label>
+        <input type="email" id="email">
+        <p class="error">Please enter a valid email address</p>
+      </article>
+      <article class="field">
+        <label class="required">Query Type</label>
+        <article class="query-grid">
+          <label class="radio-box">
+            <input type="radio" name="query" value="General Enquiry">
+            <span>General Enquiry</span>
+          </label>
+
+          <label class="radio-box">
+            <input type="radio" name="query" value="Support Request">
+            <span>Support Request</span>
+          </label>
+        </article>
+
+        <p class="error" id="queryError">Please select a query type</p>
+      </article>
+
+      <article class="field">
+        <label class="required">Message</label>
+        <textarea id="message"></textarea>
+        <p class="error">This field is required</p>
+      </article>
+
+      <article class="field">
+        <label class="checkbox">
+          <input type="checkbox" id="consent">
+          <span>I consent to being contacted by the team</span>
+        </label>
+
+        <p class="error" id="consentError">
+          To submit this form, please consent to being contacted
+        </p>
+      </article>
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
